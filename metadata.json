@@ -1,0 +1,7 @@
+{
+  "name": "K Σ Σ I",
+  "description": "A web application that converts text into natural-sounding speech using the Gemini API. Users can input text, select from various prebuilt voices, and listen to the generated audio in real-time.",
+  "requestFramePermissions": [
+    "clipboard-read"
+  ]
+}
